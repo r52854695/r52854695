@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="output/hero-banner.svg?v=4ef3d79bd2" alt="Rohit Dastidar — Cloud & DevOps · Azure · Kubernetes · Python" width="100%">
+<img src="output/hero-banner.svg?v=afdf32557a" alt="Rohit Dastidar — Cloud & DevOps · Azure · Kubernetes · Python" width="100%">
 
 </div>
 
@@ -20,8 +20,8 @@
 <p align="center"><em>Cloud & DevOps · Azure · Kubernetes · Python</em></p>
 
 <p align="center">
-  <a href="https://github.com/r52854695?tab=repositories"><img src="https://img.shields.io/badge/repositories-28-22d3ee?style=flat-square&labelColor=161b22" alt="28 public repositories"></a>
-  <a href="https://github.com/r52854695"><img src="https://img.shields.io/badge/contributions-60-3fb950?style=flat-square&labelColor=161b22" alt="60 contributions"></a>
+  <a href="https://github.com/r52854695?tab=repositories"><img src="https://img.shields.io/badge/repositories-29-22d3ee?style=flat-square&labelColor=161b22" alt="29 public repositories"></a>
+  <a href="https://github.com/r52854695"><img src="https://img.shields.io/badge/contributions-61-3fb950?style=flat-square&labelColor=161b22" alt="61 contributions"></a>
   <a href="https://github.com/r52854695?tab=followers"><img src="https://img.shields.io/badge/followers-1-a78bfa?style=flat-square&labelColor=161b22" alt="1 followers"></a>
   <img src="https://img.shields.io/badge/since-2023-f0883e?style=flat-square&labelColor=161b22" alt="Member since 2023">
 </p>
@@ -35,7 +35,7 @@
         <img src="output/terminal-card.svg?v=62e04716ac" alt="ASCII portrait of @r52854695 typing itself into a terminal" width="100%">
       </td>
       <td width="50%" valign="top">
-        <img src="output/info-card.svg?v=a5aea3c092" alt="Profile summary card: about, stack and highlights" width="100%">
+        <img src="output/info-card.svg?v=dc04e08a7e" alt="Profile summary card: about, stack and highlights" width="100%">
       </td>
     </tr>
   </table>
@@ -45,7 +45,7 @@
 
 <div align="center">
 
-<img src="output/github-contribution-animation.svg?v=1399b0c0bb" alt="Animated contribution calendar — 60 contributions, 17 active days" width="100%">
+<img src="output/github-contribution-animation.svg?v=c591f90380" alt="Animated contribution calendar — 61 contributions, 18 active days" width="100%">
 
 </div>
 
@@ -53,7 +53,7 @@
 
 <div align="center">
 
-**17** active days &nbsp;·&nbsp; **3d** longest streak &nbsp;·&nbsp; **0d** current streak &nbsp;·&nbsp; **Python** most used
+**18** active days &nbsp;·&nbsp; **3d** longest streak &nbsp;·&nbsp; **0d** current streak &nbsp;·&nbsp; **Python** most used
 
 </div>
 
@@ -63,6 +63,6 @@
   <sub>
     Every asset above is a standalone animated SVG — no JavaScript, no external CSS, no web fonts.<br>
     Generated with <a href="https://github.com/r52854695">this repository's</a> Python build:
-    <code>python build.py</code> &nbsp;·&nbsp; last run 2026-12-14 20:51 UTC
+    <code>python build.py</code> &nbsp;·&nbsp; last run 2026-12-16 00:21 UTC
   </sub>
 </div>

@@ -116,53 +116,49 @@
 Dec
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.00332;0.07711;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="102" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
-Jan
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.01309;0.08687;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</text>
-<text x="158" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="144" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Feb
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.03518;0.10897;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0262;0.09998;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="214" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="200" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Mar
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.05354;0.12732;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.04839;0.12218;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="284" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="270" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Apr
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0713;0.14509;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.06496;0.13875;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="340" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="326" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 May
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.09184;0.16562;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.08205;0.15583;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="410" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="396" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Jun
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.11144;0.18523;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.10342;0.17721;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="466" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="452" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Jul
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1286;0.20238;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.12408;0.19787;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="522" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="508" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Aug
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14723;0.22102;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13988;0.21367;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="592" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="578" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Sep
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16865;0.24244;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16015;0.23394;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="648" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="634" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Oct
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1853;0.25909;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.17867;0.25246;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="704" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="690" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Nov
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.20031;0.2741;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.19628;0.27007;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
-<text x="774" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
+<text x="760" y="94" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="10" opacity="0">
 Dec
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.22046;0.29424;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.21881;0.2926;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </text>
 </g>
 <g>
@@ -1840,7 +1836,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="424.5 142.5;424.5 142.5;430.1 134.66;429.5 135.5;429.5 135.5" keyTimes="0;0.13229;0.1985;0.25267;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13229;0.18285;0.21897;0.25267;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13229;0.18285;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.13733;0.14246;0.16064;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -1876,7 +1872,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="424.5 198.5;424.5 198.5;430.1 190.66;429.5 191.5;429.5 191.5" keyTimes="0;0.11283;0.17904;0.23322;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.11283;0.16339;0.19951;0.23322;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.11283;0.16339;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.11788;0.123;0.14118;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -1903,7 +1899,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="438.5 142.5;438.5 142.5;444.1 134.66;443.5 135.5;443.5 135.5" keyTimes="0;0.13456;0.20078;0.25495;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13456;0.18513;0.22124;0.25495;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13456;0.18513;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.13961;0.14474;0.16291;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -1939,7 +1935,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="438.5 198.5;438.5 198.5;444.1 190.66;443.5 191.5;443.5 191.5" keyTimes="0;0.11938;0.18559;0.23977;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.11938;0.16994;0.20606;0.23977;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.11938;0.16994;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.12443;0.12955;0.14773;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2038,7 +2034,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="466.5 156.5;466.5 156.5;472.1 148.66;471.5 149.5;471.5 149.5" keyTimes="0;0.13897;0.20518;0.25936;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13897;0.18953;0.22565;0.25936;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13897;0.18953;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.14402;0.14914;0.16732;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2047,7 +2043,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="466.5 170.5;466.5 170.5;472.1 162.66;471.5 163.5;471.5 163.5" keyTimes="0;0.13887;0.20508;0.25925;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13887;0.18943;0.22555;0.25925;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13887;0.18943;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv3" xlink:href="#cell-lv3"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.14391;0.14904;0.16722;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2074,7 +2070,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="480.5 114.5;480.5 114.5;486.1 106.66;485.5 107.5;485.5 107.5" keyTimes="0;0.15689;0.2231;0.27728;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.15689;0.20745;0.24357;0.27728;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15689;0.20745;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv3" xlink:href="#cell-lv3"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16194;0.16706;0.18524;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2101,7 +2097,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="480.5 156.5;480.5 156.5;486.1 148.66;485.5 149.5;485.5 149.5" keyTimes="0;0.14508;0.21129;0.26546;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.14508;0.19564;0.23176;0.26546;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14508;0.19564;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv2" xlink:href="#cell-lv2"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.15012;0.15525;0.17343;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2110,7 +2106,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="480.5 170.5;480.5 170.5;486.1 162.66;485.5 163.5;485.5 163.5" keyTimes="0;0.13894;0.20516;0.25933;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13894;0.18951;0.22562;0.25933;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13894;0.18951;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv3" xlink:href="#cell-lv3"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.14399;0.14912;0.16729;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2119,7 +2115,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="480.5 184.5;480.5 184.5;486.1 176.66;485.5 177.5;485.5 177.5" keyTimes="0;0.13862;0.20484;0.25901;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13862;0.18919;0.2253;0.25901;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13862;0.18919;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv2" xlink:href="#cell-lv2"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.14367;0.1488;0.16697;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2128,7 +2124,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="480.5 198.5;480.5 198.5;486.1 190.66;485.5 191.5;485.5 191.5" keyTimes="0;0.13111;0.19732;0.2515;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13111;0.18167;0.21779;0.2515;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13111;0.18167;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv2" xlink:href="#cell-lv2"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.13616;0.14129;0.15946;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2137,7 +2133,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="494.5 114.5;494.5 114.5;500.1 106.66;499.5 107.5;499.5 107.5" keyTimes="0;0.16229;0.2285;0.28268;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.16229;0.21285;0.24897;0.28268;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16229;0.21285;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv3" xlink:href="#cell-lv3"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16734;0.17246;0.19064;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2164,7 +2160,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="494.5 156.5;494.5 156.5;500.1 148.66;499.5 149.5;499.5 149.5" keyTimes="0;0.14646;0.21267;0.26684;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.14646;0.19702;0.23313;0.26684;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14646;0.19702;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv2" xlink:href="#cell-lv2"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.1515;0.15663;0.1748;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2182,7 +2178,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="494.5 184.5;494.5 184.5;500.1 176.66;499.5 177.5;499.5 177.5" keyTimes="0;0.13833;0.20454;0.25871;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13833;0.18889;0.22501;0.25871;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13833;0.18889;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv2" xlink:href="#cell-lv2"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.14337;0.1485;0.16668;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2191,7 +2187,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="494.5 198.5;494.5 198.5;500.1 190.66;499.5 191.5;499.5 191.5" keyTimes="0;0.13485;0.20107;0.25524;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.13485;0.18542;0.22153;0.25524;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13485;0.18542;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv2" xlink:href="#cell-lv2"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.1399;0.14503;0.1632;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2200,7 +2196,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="508.5 114.5;508.5 114.5;514.1 106.66;513.5 107.5;513.5 107.5" keyTimes="0;0.1643;0.23052;0.28469;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.1643;0.21487;0.25098;0.28469;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1643;0.21487;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16935;0.17448;0.19265;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2245,7 +2241,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="508.5 184.5;508.5 184.5;514.1 176.66;513.5 177.5;513.5 177.5" keyTimes="0;0.14711;0.21332;0.26749;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.14711;0.19767;0.23379;0.26749;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14711;0.19767;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.15215;0.15728;0.17546;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2263,7 +2259,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="522.5 114.5;522.5 114.5;528.1 106.66;527.5 107.5;527.5 107.5" keyTimes="0;0.17103;0.23724;0.29141;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.17103;0.22159;0.25771;0.29141;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.17103;0.22159;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv2" xlink:href="#cell-lv2"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.17607;0.1812;0.19938;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2272,7 +2268,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="522.5 128.5;522.5 128.5;528.1 120.66;527.5 121.5;527.5 121.5" keyTimes="0;0.16471;0.23092;0.2851;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.16471;0.21527;0.25139;0.2851;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16471;0.21527;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16976;0.17488;0.19306;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2308,7 +2304,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="522.5 184.5;522.5 184.5;528.1 176.66;527.5 177.5;527.5 177.5" keyTimes="0;0.14902;0.21523;0.26941;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.14902;0.19958;0.2357;0.26941;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14902;0.19958;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.15407;0.15919;0.17737;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2326,7 +2322,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="536.5 114.5;536.5 114.5;542.1 106.66;541.5 107.5;541.5 107.5" keyTimes="0;0.17151;0.23772;0.29189;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.17151;0.22207;0.25819;0.29189;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.17151;0.22207;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv2" xlink:href="#cell-lv2"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.17655;0.18168;0.19986;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2335,7 +2331,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="536.5 128.5;536.5 128.5;542.1 120.66;541.5 121.5;541.5 121.5" keyTimes="0;0.16765;0.23386;0.28804;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.16765;0.21821;0.25433;0.28804;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16765;0.21821;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.1727;0.17782;0.196;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2425,7 +2421,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="550.5 170.5;550.5 170.5;556.1 162.66;555.5 163.5;555.5 163.5" keyTimes="0;0.16086;0.22707;0.28125;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.16086;0.21142;0.24754;0.28125;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16086;0.21142;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16591;0.17103;0.18921;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2434,7 +2430,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="550.5 184.5;550.5 184.5;556.1 176.66;555.5 177.5;555.5 177.5" keyTimes="0;0.15938;0.22559;0.27976;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.15938;0.20994;0.24606;0.27976;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15938;0.20994;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv4" xlink:href="#cell-lv4"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16442;0.16955;0.18773;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2452,7 +2448,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="564.5 114.5;564.5 114.5;570.1 106.66;569.5 107.5;569.5 107.5" keyTimes="0;0.18119;0.2474;0.30158;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.18119;0.23175;0.26787;0.30158;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.18119;0.23175;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv4" xlink:href="#cell-lv4"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.18624;0.19136;0.20954;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2461,7 +2457,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="564.5 128.5;564.5 128.5;570.1 120.66;569.5 121.5;569.5 121.5" keyTimes="0;0.17846;0.24467;0.29885;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.17846;0.22902;0.26514;0.29885;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.17846;0.22902;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv2" xlink:href="#cell-lv2"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.18351;0.18864;0.20681;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2488,7 +2484,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="564.5 170.5;564.5 170.5;570.1 162.66;569.5 163.5;569.5 163.5" keyTimes="0;0.16281;0.22902;0.28319;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.16281;0.21337;0.24949;0.28319;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16281;0.21337;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16785;0.17298;0.19116;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2497,7 +2493,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="564.5 184.5;564.5 184.5;570.1 176.66;569.5 177.5;569.5 177.5" keyTimes="0;0.15904;0.22525;0.27943;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.15904;0.2096;0.24572;0.27943;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15904;0.2096;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv4" xlink:href="#cell-lv4"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.16409;0.16921;0.18739;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2515,7 +2511,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="578.5 114.5;578.5 114.5;584.1 106.66;583.5 107.5;583.5 107.5" keyTimes="0;0.18963;0.25584;0.31002;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.18963;0.24019;0.27631;0.31002;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.18963;0.24019;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv4" xlink:href="#cell-lv4"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.19468;0.1998;0.21798;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2524,7 +2520,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="578.5 128.5;578.5 128.5;584.1 120.66;583.5 121.5;583.5 121.5" keyTimes="0;0.18552;0.25173;0.30591;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.18552;0.23608;0.2722;0.30591;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.18552;0.23608;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv2" xlink:href="#cell-lv2"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.19057;0.19569;0.21387;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2632,7 +2628,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="592.5 198.5;592.5 198.5;598.1 190.66;597.5 191.5;597.5 191.5" keyTimes="0;0.16865;0.23487;0.28904;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.16865;0.21922;0.25533;0.28904;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16865;0.21922;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.1737;0.17883;0.197;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -2695,7 +2691,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="606.5 198.5;606.5 198.5;612.1 190.66;611.5 191.5;611.5 191.5" keyTimes="0;0.1722;0.23841;0.29259;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.1722;0.22276;0.25888;0.29259;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1722;0.22276;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
+<use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.17725;0.18238;0.20055;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -3415,7 +3411,7 @@ Fri
 <animateTransform attributeName="transform" type="translate" values="774.5 142.5;774.5 142.5;780.1 134.66;779.5 135.5;779.5 135.5" keyTimes="0;0.24038;0.30659;0.36077;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 <animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.24038;0.29094;0.32706;0.36077;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
 <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.24038;0.29094;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
+<use href="#cell-lv1" xlink:href="#cell-lv1"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.24543;0.25055;0.26873;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
@@ -3463,60 +3459,6 @@ Fri
 <use href="#cell-lv0" xlink:href="#cell-lv0"/>
 <use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
 <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.25529;0.26042;0.27859;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</use>
-</g>
-<g opacity="0">
-<animateTransform attributeName="transform" type="translate" values="788.5 128.5;788.5 128.5;794.1 120.66;793.5 121.5;793.5 121.5" keyTimes="0;0.2467;0.31291;0.36708;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-<animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.2467;0.29726;0.33338;0.36708;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2467;0.29726;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
-<use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
-<animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.25174;0.25687;0.27505;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</use>
-</g>
-<g opacity="0">
-<animateTransform attributeName="transform" type="translate" values="788.5 142.5;788.5 142.5;794.1 134.66;793.5 135.5;793.5 135.5" keyTimes="0;0.24518;0.31139;0.36557;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-<animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.24518;0.29574;0.33186;0.36557;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.24518;0.29574;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv1" xlink:href="#cell-lv1"/>
-<use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
-<animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.25023;0.25535;0.27353;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</use>
-</g>
-<g opacity="0">
-<animateTransform attributeName="transform" type="translate" values="788.5 156.5;788.5 156.5;794.1 148.66;793.5 149.5;793.5 149.5" keyTimes="0;0.23972;0.30593;0.3601;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-<animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.23972;0.29028;0.32639;0.3601;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.23972;0.29028;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
-<use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
-<animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.24476;0.24989;0.26806;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</use>
-</g>
-<g opacity="0">
-<animateTransform attributeName="transform" type="translate" values="788.5 170.5;788.5 170.5;794.1 162.66;793.5 163.5;793.5 163.5" keyTimes="0;0.23617;0.30238;0.35656;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-<animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.23617;0.28673;0.32285;0.35656;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.23617;0.28673;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
-<use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
-<animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.24122;0.24634;0.26452;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</use>
-</g>
-<g opacity="0">
-<animateTransform attributeName="transform" type="translate" values="788.5 184.5;788.5 184.5;794.1 176.66;793.5 177.5;793.5 177.5" keyTimes="0;0.22932;0.29553;0.34971;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-<animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.22932;0.27988;0.316;0.34971;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.22932;0.27988;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
-<use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
-<animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.23437;0.23949;0.25767;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-</use>
-</g>
-<g opacity="0">
-<animateTransform attributeName="transform" type="translate" values="788.5 198.5;788.5 198.5;794.1 190.66;793.5 191.5;793.5 191.5" keyTimes="0;0.22728;0.2935;0.34767;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
-<animateTransform attributeName="transform" type="scale" values="0;0;1.14;0.97;1;1" keyTimes="0;0.22728;0.27784;0.31396;0.34767;1" dur="5.15s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.445 0.05 0.55 0.95;0.215 0.61 0.355 1;0 0 1 1"/>
-<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.22728;0.27784;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.23 1 0.32 1;0 0 1 1"/>
-<use href="#cell-lv0" xlink:href="#cell-lv0"/>
-<use opacity="0" href="#cell-glint" xlink:href="#cell-glint">
-<animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.23233;0.23746;0.25563;1" dur="5.15s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.16 1 0.3 1;0.215 0.61 0.355 1;0 0 1 1"/>
 </use>
 </g>
 </g>

@@ -45,7 +45,7 @@
 
 <div align="center">
 
-<img src="output/github-contribution-animation.svg?v=b9fc368bbe" alt="Animated contribution calendar — 61 contributions, 18 active days" width="100%">
+<img src="output/github-contribution-animation.svg?v=d5417491a0" alt="Animated contribution calendar — 61 contributions, 18 active days" width="100%">
 
 </div>
 
@@ -63,6 +63,6 @@
   <sub>
     Every asset above is a standalone animated SVG — no JavaScript, no external CSS, no web fonts.<br>
     Generated with <a href="https://github.com/r52854695">this repository's</a> Python build:
-    <code>python build.py</code> &nbsp;·&nbsp; last run 2026-12-24 11:28 UTC
+    <code>python build.py</code> &nbsp;·&nbsp; last run 2026-12-25 11:30 UTC
   </sub>
 </div>
